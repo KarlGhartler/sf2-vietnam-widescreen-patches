@@ -1,0 +1,11 @@
+# Never commit game binaries or data
+*.exe
+*.dll
+*.cat
+*.bak
+*.orig
+*.patching
+sf2v-patch-backup-*/
+__pycache__/
+*.pyc
+*.png

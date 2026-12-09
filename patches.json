@@ -1,0 +1,175 @@
+{
+ "target": "Strike Fighters 2 Vietnam (Steam / ThirdWire build)",
+ "files": {
+  "StrikeFighters2 Vietnam.exe": {
+   "size": 336704,
+   "stock_sha256": "36393c76c75ce88248fb8f0082ed1b35b073ebb86028b4296796ee30fdc0cb6a"
+  },
+  "Menu/OptionsScreen.dll": {
+   "size": 159744,
+   "stock_sha256": "a00d3f01c9fc54f21d9e6f02ee3547ebbc057a3c24360650fab8de006ad6b09c"
+  },
+  "Core/GraphicsEngineDX10.dll": {
+   "size": 490496,
+   "stock_sha256": "c4b734be7facfa866a774d8f7b89f5f6e218d7d2a5f6db8cd35f5b2db0df5012"
+  },
+  "Core/ViewManager.dll": {
+   "size": 219136,
+   "stock_sha256": "31b6fb82a5c4ec13a557b8bd4a0e295e6f9316d18142fcf0f722a46a73c5306c"
+  }
+ },
+ "patches": {
+  "ultrawide": [
+   {
+    "file": "Menu/OptionsScreen.dll",
+    "offset": 388,
+    "original": "78",
+    "patched": "8c"
+   },
+   {
+    "file": "Menu/OptionsScreen.dll",
+    "offset": 16580,
+    "original": "450883e800743883e8027423487410d90570e60110d95d08d945085dc20400d9056ce60110d95d08d945085dc20400d90568e60110d95d08d945085dc20400d90564e60110d95d08d945085dc20400",
+    "patched": "415883f8037525db4110da7114d9056ce60110ded9dfe0f6c4017408db4110da7114eb27d9056ce60110eb1f85c0741583f8027408d90570e60110eb0ed90568e60110eb06d90564e601105dc39090"
+   },
+   {
+    "file": "Menu/OptionsScreen.dll",
+    "offset": 18349,
+    "original": "465883e800742083e8027413487408d90570e60110eb16d9056ce60110eb0ed90568e60110eb06d90564e60110",
+    "patched": "cee80df9ffffeb2590909090909090909090909090909090909090909090909090909090909090909090909090"
+   },
+   {
+    "file": "Menu/OptionsScreen.dll",
+    "offset": 151294,
+    "original": "d53ce53cf53c053d",
+    "patched": "0000000000000000"
+   },
+   {
+    "file": "Menu/OptionsScreen.dll",
+    "offset": 151462,
+    "original": "be33c633ce33d633",
+    "patched": "0000000000000000"
+   },
+   {
+    "file": "Menu/OptionsScreen.dll",
+    "offset": 156537,
+    "original": "0000000000000000000000000000000000",
+    "patched": "40000014000000d33cea3cfb3c033d0b3d"
+   },
+   {
+    "file": "StrikeFighters2 Vietnam.exe",
+    "offset": 13228,
+    "original": "d905800a4300",
+    "patched": "d945f0909090"
+   }
+  ],
+  "nominimize": [
+   {
+    "file": "StrikeFighters2 Vietnam.exe",
+    "offset": 19312,
+    "original": "56",
+    "patched": "c3"
+   }
+  ],
+  "borderless": [
+   {
+    "file": "Core/GraphicsEngineDX10.dll",
+    "offset": 135780,
+    "original": "74",
+    "patched": "eb"
+   },
+   {
+    "file": "Core/GraphicsEngineDX10.dll",
+    "offset": 157110,
+    "original": "0f94c1",
+    "patched": "b10190"
+   },
+   {
+    "file": "Core/GraphicsEngineDX10.dll",
+    "offset": 157293,
+    "original": "899de8feffff",
+    "patched": "909090909090"
+   },
+   {
+    "file": "Core/GraphicsEngineDX10.dll",
+    "offset": 158611,
+    "original": "74",
+    "patched": "eb"
+   },
+   {
+    "file": "StrikeFighters2 Vietnam.exe",
+    "offset": 1700,
+    "original": "0f85f3000000",
+    "patched": "909090909090"
+   },
+   {
+    "file": "StrikeFighters2 Vietnam.exe",
+    "offset": 1920,
+    "original": "08",
+    "patched": "00"
+   }
+  ],
+  "fov": [
+   {
+    "file": "Core/ViewManager.dll",
+    "offset": 396,
+    "original": "64",
+    "patched": "7c"
+   },
+   {
+    "file": "Core/ViewManager.dll",
+    "offset": 488,
+    "original": "6a60",
+    "patched": "0061"
+   },
+   {
+    "file": "Core/ViewManager.dll",
+    "offset": 528,
+    "original": "4c",
+    "patched": "81"
+   },
+   {
+    "file": "Core/ViewManager.dll",
+    "offset": 568,
+    "original": "40",
+    "patched": "44"
+   },
+   {
+    "file": "Core/ViewManager.dll",
+    "offset": 35760,
+    "original": "558bec83ec0c56",
+    "patched": "e9b5d801009090"
+   },
+   {
+    "file": "Core/ViewManager.dll",
+    "offset": 35938,
+    "original": "74",
+    "patched": "eb"
+   },
+   {
+    "file": "Core/ViewManager.dll",
+    "offset": 156778,
+    "original": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "patched": "60833d40770310007524684c310310ff158480021085c07422686431031050ff159080021085c07412a340770310a14077031089c38b7c2418eb0d61558bec83ec0c56e90527feff31c9be783103100fb61684d274115152ffd359f6c48074038a4e014646ebe8e3d28b470c81482400004000d987b4000000680000003f80f9017505d80424eb03d8242483c404d99fb4000000eba5"
+   },
+   {
+    "file": "Core/ViewManager.dll",
+    "offset": 160018,
+    "original": "70",
+    "patched": "f0"
+   },
+   {
+    "file": "Core/ViewManager.dll",
+    "offset": 202572,
+    "original": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "patched": "7500730065007200330032002e0064006c006c00000000004765744173796e634b6579537461746500000000bd026d02bb016b01"
+   },
+   {
+    "file": "Core/ViewManager.dll",
+    "offset": 215909,
+    "original": "0000000000000000000000000000000000000000000000",
+    "patched": "700200180000006d3075307b3084308b3094309930b530"
+   }
+  ]
+ }
+}
